@@ -16,6 +16,7 @@
     - Projects are typically divided into separate **repositories**
         - Can contain almost any type of data (files, folders, images, videos, etc.)
         - Can contain an optional **README file** - relevant info about repository written in Markdown language
+        
     ![img](image.png)
 
 
