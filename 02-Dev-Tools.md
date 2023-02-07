@@ -5,7 +5,7 @@
 (https://code.visualstudio.com/docs)
 
 ## **Why topics matters as it relates to module**
-- 
+- Github and VS Code will be used all throughout the Code Fellows curriculum and is prevalent throughout the tech industry, so it is essential we create a firm foundation
 
 ## **Reading Notes**
 
