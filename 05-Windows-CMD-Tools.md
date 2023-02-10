@@ -1,6 +1,6 @@
 ## **Ops 201 Class 04 - Reading - Troubleshooting Techniques**
 
-### **[How to Troubleshoot – CompTIA A+]** (https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
+### **[How to Troubleshoot – CompTIA A+ 220-902 – 5.5]** (https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
 
 ### **Why topics matters as it relates to module**
 
