@@ -52,4 +52,6 @@
     - **MAC Filtering** - can prevent unknown systems from accessing your network
 
 ### **Things I want to know more about**
-    
+
+- What are the most common exploits used against the SMB protocol?
+- What type of encryption does SMB 3.1.1 support and how does it compare to previous dialects?
