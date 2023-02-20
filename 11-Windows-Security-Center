@@ -4,16 +4,16 @@
 
 ### **Why topic matters**
 
-- We will likely encounter many situations in our future professions that require use to use Windows Defender Security Center's tools.
+- We will likely encounter many situations in our future professions that require us to use Windows Defender Security Center's tools.
 
 ### **Reading Notes**
 
 - **Windows Defender Security Center** - first introduced through Windows 10 Creators Update
-    - Provides a GUI that outlines current security settings, their importance, and how to change them
+    - Provides GUI that outlines current security settings, their importance, and how to change them
     - Can also include third party security applications installed
 - **Virus & threat protection** - scan results, threat protection, 3rd party AV
 - **Device performance & health** - battery life, storage capacity, updates, drivers, restore or refresh Windows
-    - If an issue is discovered a yellow exclamation mark icon overlay is displayed, can be found in **View Health Report**
+    - If issue is discovered yellow exclamation mark icon overlay is displayed, can be found in **View Health Report**
 - **Firewall & network protection** - firewall settings, network troubleshooting, local networks
 - **App & browser control** - enables modifying app & browser settings, provides online warnings
 - **Family Options** - monitor family devices, configure parental controls, limit purchasing
