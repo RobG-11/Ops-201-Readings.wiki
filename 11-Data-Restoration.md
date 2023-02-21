@@ -62,5 +62,5 @@
 
 ### **Things I want to know more about** - 
 
-- What othere hard drive erasing utilities are common and what does the DoD currently use?
-- 
+- What other hard drive erasing utilities are common and what does the DoD currently use?
+- What are the most common SSD Health monitoring applications?
