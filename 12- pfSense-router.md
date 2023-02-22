@@ -1,4 +1,4 @@
-## **Ops 201 Class 11 - Data Restoration, Startup Repair, and Secure Disposal**
+## **Ops 201 Class 12 - Data Restoration, Startup Repair, and Secure Disposal**
 
 ### **[Introduction to pfSense]** (https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
 
